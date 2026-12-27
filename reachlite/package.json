@@ -1,14 +1,32 @@
 {
   "name": "reachlite",
-  "version": "0.1.0",
-  "description": "Offline-first, low-bandwidth fetch utilities for browser applications.",
+  "version": "0.2.0",
+  "description": "A lightweight JSX and offline-first JavaScript UI framework.",
   "type": "module",
   "main": "./src/index.js",
   "module": "./src/index.js",
-  "exports": { ".": "./src/index.js" },
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./jsx-runtime": {
+      "types": "./src/jsx-runtime.d.ts",
+      "import": "./src/jsx-runtime.js"
+    },
+    "./jsx-dev-runtime": {
+      "types": "./src/jsx-runtime.d.ts",
+      "import": "./src/jsx-dev-runtime.js"
+    }
+  },
   "files": ["src"],
-  "scripts": { "test": "node --test", "test:watch": "node --test --watch" },
-  "keywords": ["offline-first", "low-bandwidth", "cache", "request-queue", "javascript"],
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "keywords": ["jsx", "ui-framework", "offline-first", "low-bandwidth", "cache", "javascript"],
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": { "node": ">=18" },
+  "sideEffects": false
 }
