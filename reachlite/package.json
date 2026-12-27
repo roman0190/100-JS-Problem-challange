@@ -1,0 +1,14 @@
+{
+  "name": "reachlite",
+  "version": "0.1.0",
+  "description": "Offline-first, low-bandwidth fetch utilities for browser applications.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "files": ["src"],
+  "scripts": { "test": "node --test", "test:watch": "node --test --watch" },
+  "keywords": ["offline-first", "low-bandwidth", "cache", "request-queue", "javascript"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
