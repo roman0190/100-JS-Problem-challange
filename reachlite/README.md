@@ -120,7 +120,15 @@ Use `useOnlineStatus()` inside a function component to react to browser online/o
 
 A queued request returns a synthetic Response with status **202 Accepted**. It means the request was saved locally, not that the server processed it.
 
-## Development
+## Run the browser demo
+
+    cd reachlite/examples
+    npm install
+    npm run dev
+
+Open the local URL printed by Vite. The demo includes a counter and live online/offline status.
+
+## Development and tests
 
     git clone https://github.com/roman0190/100-JS-Problem-challange.git
     cd 100-JS-Problem-challange
@@ -132,6 +140,7 @@ A queued request returns a synthetic Response with status **202 Accepted**. It m
 
 - The renderer rebuilds the entire root DOM on each state update. Focus, selection, and DOM-local state may be lost. A keyed reconciliation engine is a planned next step.
 - No server-side rendering, hydration, context, error boundaries, suspense, or concurrent rendering yet.
+- `dangerouslySetInnerHTML` should never receive untrusted HTML.
 - Hooks must be called unconditionally and in the same order on every component render.
 - This is an early browser UI runtime, not a drop-in React replacement.
 - GET cache keys currently use the full URL. Authentication-aware cache partitioning and expiration policies are not implemented.
